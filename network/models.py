@@ -7,8 +7,8 @@ from products.models import Product
 class NetworkNode(models.Model):
     """Модель узла иерархической сети поставщиков."""
 
-    name = models.CharField(max_length=255)
-    email = models.EmailField()
+    name = models.CharField(max_length=255, help_text="Название узла сети")
+    email = models.EmailField(help_text="Контактный email узла")
     country = models.CharField(max_length=255)
     city = models.CharField(max_length=255)
     street = models.CharField(max_length=255)

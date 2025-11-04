@@ -9,8 +9,10 @@ from .serializers import NetworkNodeSerializer
 
 
 class NetworkNodeViewSet(viewsets.ModelViewSet):
-    """ViewSet для CRUD операций с NetworkNode."""
-
+    """
+    API endpoint для управления узлами сети.
+    Предоставляет операции CRUD для узлов иерархической сети поставщиков.
+    """
     queryset = NetworkNode.objects.all()
     serializer_class = NetworkNodeSerializer
     authentication_classes = [TokenAuthentication]

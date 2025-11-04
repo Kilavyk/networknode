@@ -29,6 +29,7 @@ INSTALLED_APPS = [
     "django_filters",
     "products",
     "network",
+    "drf_yasg",
 ]
 
 MIDDLEWARE = [
