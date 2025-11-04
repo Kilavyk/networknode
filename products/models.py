@@ -3,6 +3,7 @@ from django.db import models
 
 class Product(models.Model):
     """Модель товара."""
+
     name = models.CharField(max_length=255)
     model = models.CharField(max_length=255)
     release_date = models.DateField()

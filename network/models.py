@@ -1,10 +1,12 @@
-from django.db import models
 from django.core.exceptions import ValidationError
+from django.db import models
+
 from products.models import Product
 
 
 class NetworkNode(models.Model):
     """Модель узла иерархической сети поставщиков."""
+
     name = models.CharField(max_length=255)
     email = models.EmailField()
     country = models.CharField(max_length=255)
@@ -12,11 +14,11 @@ class NetworkNode(models.Model):
     street = models.CharField(max_length=255)
     house_number = models.CharField(max_length=20)
     supplier = models.ForeignKey(
-        'self',
+        "self",
         on_delete=models.CASCADE,
         null=True,
         blank=True,
-        related_name='subordinates'
+        related_name="subordinates",
     )
     debt = models.DecimalField(max_digits=12, decimal_places=2, default=0)
     created_at = models.DateTimeField(auto_now_add=True)

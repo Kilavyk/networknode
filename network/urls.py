@@ -1,10 +1,11 @@
+from django.urls import include, path
 from rest_framework.routers import DefaultRouter
-from django.urls import path, include
+
 from .views import NetworkNodeViewSet
 
 router = DefaultRouter()
-router.register(r'network-nodes', NetworkNodeViewSet)
+router.register(r"network-nodes", NetworkNodeViewSet)
 
 urlpatterns = [
-    path('api/', include(router.urls)),
+    path("api/", include(router.urls)),
 ]
